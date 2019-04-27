@@ -14,4 +14,5 @@ public class OverallClass {
     private int id;
     @TableColumn
     private String name;
-}```
+}
+```
