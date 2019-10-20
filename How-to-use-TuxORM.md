@@ -1,5 +1,5 @@
 # Step One!
-Read [this](https://github.com/wherkamp/tuxjsql/wiki/Creating-your-first-TuxJSQL-SQLBuilder)
+Read [this](https://tuxjsql.dev/)
 After that you can create a TOConnection with the following code
 ```java
 TOConnection connection = new TOConnection(sqlBuilder);
